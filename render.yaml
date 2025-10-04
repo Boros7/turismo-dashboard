@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: turismo-colombia-dashboard
+    env: docker
+    docker:
+      dockerfile: Dockerfile
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: true
+    plan: free
